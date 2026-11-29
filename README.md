@@ -29,3 +29,6 @@ Four images were supplied for the subject's personal bioSite. The Rome, Santorin
 ## Validation
 
 Before submitting, validate each HTML page using https://validator.w3.org/nu/ and the stylesheet using https://jigsaw.w3.org/css-validator/. Correct any reported errors and save screenshots if requested.
+
+## Deployment
+Publish the main branch, /(root), in Settings → Pages. Expected URL: https://abyford453.github.io/bioSite/ .
